@@ -109,9 +109,9 @@
   <text x="304" y="178" class="mono key">Stack</text>
   <text x="412" y="178" class="mono val" fill="#e6edf3">Python · R · Shell · Automation</text>
   <text x="304" y="200" class="mono key">GitHub</text>
-  <text x="412" y="200" class="mono val" fill="#e6edf3">3 public repos · 4 stars · 8 followers</text>
+  <text x="412" y="200" class="mono val" fill="#e6edf3">4 public repos · 4 stars · 8 followers</text>
   <text x="304" y="222" class="mono key">Status</text>
-  <text x="412" y="222" class="mono val" fill="#e6edf3">Mostly lurking in private repos</text>
+  <text x="412" y="222" class="mono val" fill="#e6edf3">Quietly shipping (2 contribs/yr)</text>
   <text x="304" y="244" class="mono key">Fortune</text>
   <text x="412" y="244" class="mono val" fill="#d2a8ff">&quot;Keeping it minimal since 2019.&quot;</text>
 
