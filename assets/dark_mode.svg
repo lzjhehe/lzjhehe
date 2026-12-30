@@ -103,7 +103,7 @@
   <text x="304" y="112" class="mono key">Host</text>
   <text x="412" y="112" class="mono val" fill="#e6edf3">GitHub · Cyberspace</text>
   <text x="304" y="134" class="mono key">Uptime</text>
-  <text x="412" y="134" class="mono val" fill="#e6edf3">7y 3m 13d (since 2019)</text>
+  <text x="412" y="134" class="mono val" fill="#e6edf3">7y 3m 14d (since 2019)</text>
   <text x="304" y="156" class="mono key">Kernel</text>
   <text x="412" y="156" class="mono val" fill="#e6edf3">Curiosity · Coffee · Quiet Side Quests</text>
   <text x="304" y="178" class="mono key">Stack</text>
@@ -113,7 +113,7 @@
   <text x="304" y="222" class="mono key">Status</text>
   <text x="412" y="222" class="mono val" fill="#e6edf3">Quietly shipping (2 contribs/yr)</text>
   <text x="304" y="244" class="mono key">Fortune</text>
-  <text x="412" y="244" class="mono val" fill="#d2a8ff">&quot;Less noise, more signal.&quot;</text>
+  <text x="412" y="244" class="mono val" fill="#d2a8ff">&quot;Works on my machine (certified).&quot;</text>
 
   <!-- Neofetch color swatches -->
   <rect x="304" y="268" width="22" height="12" rx="3" fill="#484f58"/>
@@ -124,7 +124,7 @@
   <rect x="444" y="268" width="22" height="12" rx="3" fill="#d2a8ff"/>
   <rect x="472" y="268" width="22" height="12" rx="3" fill="#39c5cf"/>
   <rect x="500" y="268" width="22" height="12" rx="3" fill="#b1bac4"/>
-  <text x="788" y="278" text-anchor="end" class="mono sync">synced 2026-12-30</text>
+  <text x="788" y="278" text-anchor="end" class="mono sync">synced 2026-12-31</text>
 
   <!-- Bottom prompt -->
   <text x="304" y="306" class="mono prompt" xml:space="preserve"><tspan fill="#7ee787">$</tspan> <tspan fill="#e6edf3">neofetch --stealth --daily</tspan> <tspan fill="#58a6ff" class="cursor">▌</tspan></text>
